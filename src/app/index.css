@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+  html, body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    min-height: 100dvh;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+
+:root {
+  --background: 255 0% 100%;
+  --foreground: 0 0% 0%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 0%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 0%;
+  --primary: 142 76% 36%;
+  --primary-foreground: 0 0% 100%;
+  --primary-glow: 142 76% 50%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 0 0% 0%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 0 0% 35%;
+  --accent: 217 60% 96%;
+  --accent-foreground: 0 0% 0%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 142 76% 36%;
+  --radius: 0.5rem;
+  --sidebar-background: 210 40% 98%;
+  --sidebar-foreground: 0 0% 10%;
+  --sidebar-primary: 142 76% 36%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 210 40% 96.1%;
+  --sidebar-accent-foreground: 0 0% 0%;
+  --sidebar-border: 214.3 31.8% 91.4%;
+  --sidebar-ring: 142 76% 36%;
+  --gradient-hero: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(217 60% 25%) 100%);
+  --gradient-subtle: linear-gradient(135deg, hsl(142 30% 95%) 0%, hsl(217 30% 97%) 100%);
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-card-hover: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+  --card: 222.2 84% 4.9%;
+  --primary: 217.2 91.2% 59.8%;
+  --border: 217.2 32.6% 17.5%;
+  --sidebar-background: 222.2 84% 4.9%;
+  --sidebar-foreground: 210 40% 98%;
+}
+
+.min-h-dvh { min-height: 100dvh; }
+.h-dvh { height: 100dvh; }
